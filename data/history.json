@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T10:17:30+08:00",
+ "updated_at": "2026-12-09T10:28:13+08:00",
  "records": [
   {
    "date": "2026-09-17",
@@ -726,6 +726,23 @@
    "national_score": 54.1,
    "yaogu_count": 8,
    "position_pct": 0.1562,
+   "mode": "morning"
+  },
+  {
+   "date": "2026-12-09",
+   "regime": "弱势调整",
+   "code": "weak",
+   "score": -29.7,
+   "bull_prob": 6.4,
+   "etf_close": 0.805,
+   "etf_chg_pct": 0.0,
+   "turnover_yi": 6383.5,
+   "limit_up": 30,
+   "limit_down": 2,
+   "up_ratio": 0.2249,
+   "national_score": 60.2,
+   "yaogu_count": 0,
+   "position_pct": 0.0537,
    "mode": "morning"
   }
  ]
