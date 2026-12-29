@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T09:15:17+08:00",
+ "updated_at": "2026-12-29T09:41:25+08:00",
  "records": [
   {
    "date": "2026-09-17",
@@ -911,6 +911,23 @@
    "limit_down": 66,
    "up_ratio": 0.0,
    "national_score": 50.0,
+   "yaogu_count": 0,
+   "position_pct": 0.0,
+   "mode": "morning"
+  },
+  {
+   "date": "2026-12-29",
+   "regime": "震荡市",
+   "code": "range",
+   "score": -0.2,
+   "bull_prob": 14.3,
+   "etf_close": 0.702,
+   "etf_chg_pct": 0.72,
+   "turnover_yi": 1538.9,
+   "limit_up": 16,
+   "limit_down": 14,
+   "up_ratio": 0.4986,
+   "national_score": 56.7,
    "yaogu_count": 0,
    "position_pct": 0.0,
    "mode": "morning"
